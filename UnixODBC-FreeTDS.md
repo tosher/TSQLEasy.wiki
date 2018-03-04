@@ -1,6 +1,6 @@
 ## Install UnixODBC+FreeTDS
 ```
-sudo apt-get install unixodbc unixodbc-devfreetds-bin freetds-common freetds-dev libct4 libsybdb5
+sudo apt-get install unixodbc unixodbc-dev freetds-bin freetds-common freetds-dev libct4 libsybdb5 tdsodbc
 ```
 
 ## Settings

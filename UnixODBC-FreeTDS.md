@@ -47,3 +47,28 @@ Database = mydbname
     "autocommit": true
     }
 ```
+
+## Check connection
+
+With tsql:
+```bash
+> tsql -S MyServer -U username -P userpassword
+locale is "en_US.UTF-8"
+locale charset is "UTF-8"
+using default charset "UTF-8"
+1> 
+```
+
+With isql:
+```bash
+> isql -v MYSRVDSN username userpassword
++---------------------------------------+
+| Connected!                            |
+|                                       |
+| sql-statement                         |
+| help [tablename]                      |
+| quit                                  |
+|                                       |
++---------------------------------------+
+SQL> 
+```
